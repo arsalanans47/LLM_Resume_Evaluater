@@ -207,8 +207,16 @@ flowchart LR
 - The script pauses between API calls with `time.sleep(5)` to avoid burst traffic and reduce the risk of DoS-like request behavior.
 
 ## Future Improvements
-- Move job description input to file upload or CLI argument
+- Add a frontend application so users can upload resumes and job descriptions from a browser interface
+- Integrate the frontend with a backend service/API so the app can process requests end-to-end from the UI
+- Show each candidate's resume matching percentage with the job description directly in the frontend dashboard
+- Keep the service simple for free users by allowing only 3 resume evaluations per day per IP address, with usage resets the next day
+- Monitor daily usage by IP address to enforce the free-tier limit without requiring user authentication for basic users
+- Offer a paid subscription plan for users who want unlimited or higher-volume access beyond the free daily limit
+- Require authentication only for subscribed users who access premium features or higher usage beyond the free daily quota
 - Add JSON export for candidate rankings
 - Add retry/backoff for API reliability
 - Add unit tests for parsers and scoring pipeline
 - Convert script into a reusable package entrypoint
+- Deploy the product to a cloud platform so it is accessible to users online
+- Add CI/CD pipeline for automated testing and deployment
